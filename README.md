@@ -23,3 +23,6 @@ It's not built for use in production environments.
 ---
 
 This library is not produced or endorsed by, or otherwise affiliated with, the PHP-FIG.
+
+> [!NOTE]
+> This package was never released. PSR Mock is being replaced by [psr-components](https://github.com/psr-components/psr-components); use [psr-components/http-handlers](https://github.com/psr-components/http-handlers) instead, whose `Testing\FakeHandler` is a PSR-15 fake.
